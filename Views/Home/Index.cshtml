@@ -1,8 +1,67 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Dashboard";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container mt-4">
+
+    <h1 class="mb-2">Personal Expense Tracker</h1>
+    <p class="text-muted">Welcome to your financial dashboard.</p>
+
+    <hr />
+
+    <div class="row mt-4">
+
+        <!-- Total Balance -->
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="text-muted">Total Balance</h5>
+                    <h2 class="text-primary">R 0.00</h2>
+                    <p class="mb-0">Your available balance</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Total Income -->
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="text-muted">Total Income</h5>
+                    <h2 class="text-success">R 0.00</h2>
+                    <p class="mb-0">Money received</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Total Expenses -->
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="text-muted">Total Expenses</h5>
+                    <h2 class="text-danger">R 0.00</h2>
+                    <p class="mb-0">Money spent</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Recent Transactions -->
+    <div class="card shadow-sm border-0 mt-4">
+
+        <div class="card-header bg-white py-3">
+            <h4 class="mb-0">Recent Transactions</h4>
+        </div>
+
+        <div class="card-body">
+
+            <p class="text-muted">
+                No transactions available yet.
+                Start by adding your first transaction!
+            </p>
+
+        </div>
+
+    </div>
+
 </div>
